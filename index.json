@@ -1,0 +1,85 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "SY",
+  "name": "Syria"
+ },
+ "at": "2026-12-09T19:44:20Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 50940,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 8672,
+   "bytes": 899746,
+   "south": 32.3166,
+   "north": 33.5168
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 8744,
+   "bytes": 899735,
+   "south": 33.5167,
+   "north": 34.7005
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 7659,
+   "bytes": 899817,
+   "south": 34.7004,
+   "north": 35.1437
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 9041,
+   "bytes": 899747,
+   "south": 35.1437,
+   "north": 36.0579
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 8357,
+   "bytes": 899876,
+   "south": 36.0579,
+   "north": 36.3737
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 8467,
+   "bytes": 665904,
+   "south": 36.3736,
+   "north": 37.3211
+  }
+ ],
+ "bytes": 5164825,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 9748,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 9009,
+    "bytes": 899761,
+    "south": 32.3234,
+    "north": 36.8656
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 739,
+    "bytes": 72044,
+    "south": 36.8657,
+    "north": 37.2873
+   }
+  ],
+  "bytes": 971805
+ },
+ "repository": "civic-perks-osm-sy",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
