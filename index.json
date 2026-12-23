@@ -4,56 +4,56 @@
   "iso": "SY",
   "name": "Syria"
  },
- "at": "2026-12-09T19:44:20Z",
+ "at": "2026-12-23T10:01:58Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 50940,
+ "count": 50974,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 8672,
-   "bytes": 899746,
+   "count": 8668,
+   "bytes": 899823,
    "south": 32.3166,
-   "north": 33.5168
+   "north": 33.5167
   },
   {
    "file": "places/part-0002.json",
-   "count": 8744,
-   "bytes": 899735,
+   "count": 8753,
+   "bytes": 899906,
    "south": 33.5167,
-   "north": 34.7005
+   "north": 34.6998
   },
   {
    "file": "places/part-0003.json",
-   "count": 7659,
-   "bytes": 899817,
-   "south": 34.7004,
-   "north": 35.1437
+   "count": 7653,
+   "bytes": 899756,
+   "south": 34.6997,
+   "north": 35.1431
   },
   {
    "file": "places/part-0004.json",
-   "count": 9041,
-   "bytes": 899747,
-   "south": 35.1437,
-   "north": 36.0579
+   "count": 9020,
+   "bytes": 899720,
+   "south": 35.143,
+   "north": 36.0512
   },
   {
    "file": "places/part-0005.json",
-   "count": 8357,
-   "bytes": 899876,
-   "south": 36.0579,
-   "north": 36.3737
+   "count": 8373,
+   "bytes": 899801,
+   "south": 36.0512,
+   "north": 36.3728
   },
   {
    "file": "places/part-0006.json",
-   "count": 8467,
-   "bytes": 665904,
-   "south": 36.3736,
+   "count": 8507,
+   "bytes": 670618,
+   "south": 36.3727,
    "north": 37.3211
   }
  ],
- "bytes": 5164825,
+ "bytes": 5169624,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -64,22 +64,31 @@
    {
     "file": "cities/part-0001.json",
     "count": 9009,
-    "bytes": 899761,
+    "bytes": 899762,
     "south": 32.3234,
     "north": 36.8656
    },
    {
     "file": "cities/part-0002.json",
     "count": 739,
-    "bytes": 72044,
-    "south": 36.8657,
+    "bytes": 72043,
+    "south": 36.8656,
     "north": 37.2873
    }
   ],
   "bytes": 971805
  },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T10:01:58Z",
+  "count": 766,
+  "routes": 45,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
+ },
  "repository": "civic-perks-osm-sy",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 11876
+ "cells": 11870
 }
